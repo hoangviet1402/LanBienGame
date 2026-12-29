@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#082348">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Bếp Bên Vịnh • Quán hải sản & lặn biển</title>
+<link rel="icon" href="art/d12.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+  <section id="land" aria-label="Quán hải sản">
+    <div id="pier"><i></i><i></i><i></i></div>
+    <div id="chimney"></div>
+    <button id="eatery" data-do="cafe" aria-label="Mở quán ăn"></button>
+    <button id="order" data-do="cafe"></button>
+  </section>
+  <section id="sea" aria-label="Vùng biển">
+    <div id="reef"></div><div id="rays"></div><div id="waves"></div><div id="foam"></div>
+    <div id="pool"></div>
+    <div id="diver"><img src="art/s0.webp" alt="Thợ lặn"><i></i><i></i><i></i></div>
+    <div id="treasure"></div>
+  </section>
+  <header id="stats"></header>
+  <div id="actions"></div>
+  <nav id="tabs" aria-label="Chức năng"></nav>
+  <div id="diveUI" hidden></div>
+  <section id="battle" hidden aria-label="Thử thách bắt cá"></section>
+  <div id="veil" hidden><section role="dialog" aria-modal="true" aria-labelledby="panelTitle" id="sheet"></section></div>
+  <div id="notify" role="status"></div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
